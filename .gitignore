@@ -1,0 +1,11 @@
+# Visual Studio 2010 / VB.NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# Todoデータ（入れない）
+todos.txt
