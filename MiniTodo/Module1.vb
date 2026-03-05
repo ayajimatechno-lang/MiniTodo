@@ -8,8 +8,7 @@ Imports System.IO
 Module Module1
 
     Sub Main(ByVal args As String())
-        ' todos.txt は exe と同じ場所（bin\Debug 等）に作られる
-        Dim dataPath As String = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "todos.txt")
+        Dim dataPath As String = Path.Combine("D:\GitTest\MiniTodo", "todos.txt")
         Dim store As New TodoStore(dataPath)
 
         If args Is Nothing OrElse args.Length = 0 Then
@@ -76,7 +75,7 @@ Module Module1
 
         ' 黒い画面がすぐ消えないように
         Console.WriteLine("")
-        Console.WriteLine("Enterで終了")
+        Console.WriteLine("Enterで終わります")
         Console.ReadLine()
     End Sub
 
