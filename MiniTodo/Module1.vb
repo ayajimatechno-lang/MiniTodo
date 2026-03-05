@@ -76,7 +76,7 @@ Module Module1
 
         ' 黒い画面がすぐ消えないように
         Console.WriteLine("")
-        Console.WriteLine("Enterキーで終了")
+        Console.WriteLine("Enterで終了")
         Console.ReadLine()
     End Sub
 
